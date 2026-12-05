@@ -1,6 +1,6 @@
 # AemiUtilities compatibility package
 
-The implementation now lives in [Aemi](https://github.com/Aemi-Studio/aemi).
+The implementation now lives in [Aemi](https://github.com/g-cqd/Aemi).
 This package preserves the `AemiUtilities` product and import while resolving Aemi from
 its published `main` branch. It contains no duplicate implementation.
 
