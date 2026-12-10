@@ -10,7 +10,7 @@ let package = Package(
     .library(name: "AemiUtilities", targets: ["AemiUtilities"])
   ],
   dependencies: [
-    .package(url: "https://github.com/g-cqd/AemiLegacy.git", from: "0.1.0")
+    .package(url: "https://github.com/g-cqd/AemiLegacy.git", from: "0.1.1")
   ],
   targets: [
     .target(
