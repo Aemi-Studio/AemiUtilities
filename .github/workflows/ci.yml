@@ -24,7 +24,7 @@ jobs:
         run: sudo xcode-select -s /Applications/Xcode_26.6.app
       - name: Install Swift 6.4
         if: matrix.swift == '6.4'
-        uses: g-cqd/swift-ci/setup-swift@b53fa36a3673a39aa0c83359c1bbec84a0d1ef32 # swift-ci b53fa36
+        uses: g-cqd/swift-ci/setup-swift@06837b8b50d19619115d4ad3bb63515845df5f44 # v0.1.11
         with:
           swift-version: '6.4.1'
       - run: swift --version
